@@ -1,6 +1,6 @@
 {
   "schema": "roads-at-risk-flood-stats-v2",
-  "generatedAt": "2026-11-29T08:29:15.698584Z",
+  "generatedAt": "2026-11-29T14:26:30.503451Z",
   "gaugeName": "Sea Bright",
   "station": {
     "usgsGaugeId": "01407600",
@@ -43078,8 +43078,8 @@
     }
   ],
   "sourceFreshness": {
-    "checkedAtUtc": "2026-11-29T08:29:15.698584Z",
-    "latestObservationUtc": "2026-11-29T08:12:00Z",
+    "checkedAtUtc": "2026-11-29T14:26:30.503451Z",
+    "latestObservationUtc": "2026-11-29T14:12:00Z",
     "source": "USGS NWIS instantaneous values",
     "usgsGaugeId": "01407600",
     "parameterCd": "72279",
@@ -43087,11 +43087,11 @@
     "units": "ft",
     "responseDigests": [
       {
-        "url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=01407600&parameterCd=72279&startDT=2026-11-28T05:00:00Z&endDT=2026-11-29T08:29:15.698584Z&siteStatus=all",
-        "sha256": "f1b63987216433fc4a02b42c2c2b17b7536a08bebcc134e5ad8891cfc314407d",
-        "bytes": 24292
+        "url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=01407600&parameterCd=72279&startDT=2026-11-29T05:00:00Z&endDT=2026-11-29T14:26:30.503451Z&siteStatus=all",
+        "sha256": "0e9711270a5e31b7a0981f4e0848434bef48c2a2319e0aa197a61d65abc093da",
+        "bytes": 10002
       }
     ],
-    "incrementalFromLocalDate": "2026-11-28"
+    "incrementalFromLocalDate": "2026-11-29"
   }
 }
