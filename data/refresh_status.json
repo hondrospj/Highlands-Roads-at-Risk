@@ -1,15 +1,15 @@
 {
   "profile": "roads",
-  "checkedAtUtc": "2026-12-01T02:39:08.000071Z",
+  "checkedAtUtc": "2026-12-01T08:38:09.756982Z",
   "station": "01407600",
   "datum": "NAVD88",
-  "latestObservationUtc": "2026-12-01T02:24:00Z",
-  "archiveEndDate": "2026-11-30",
+  "latestObservationUtc": "2026-12-01T08:24:00Z",
+  "archiveEndDate": "2026-12-01",
   "latestUpstreamCycleUtc": null,
   "files": {
     "flood_stats.json": {
-      "sha256": "5283861dcfd97469e05c0aa1326a511ef7ab06a588af8eca895ef73a3518918f",
-      "bytes": 837072
+      "sha256": "aa14ef9125c98a478b0099c17f88bdf0bcf134aebb4ca83f6e90868a939bfebc",
+      "bytes": 837208
     }
   }
 }
