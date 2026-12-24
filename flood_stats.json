@@ -1,6 +1,6 @@
 {
   "schema": "roads-at-risk-flood-stats-v2",
-  "generatedAt": "2026-12-24T08:30:01.269717Z",
+  "generatedAt": "2026-12-24T14:26:51.136667Z",
   "gaugeName": "Sea Bright",
   "station": {
     "usgsGaugeId": "01407600",
@@ -15,8 +15,8 @@
     "days": 6155,
     "years": 16.85,
     "classificationCounts": {
-      "none": 5427,
-      "minor": 648,
+      "none": 5426,
+      "minor": 649,
       "moderate": 71,
       "major": 9
     }
@@ -174,7 +174,6 @@
     -0.38,
     -0.25,
     -0.2,
-    -0.05,
     -0.05,
     -0.03,
     -0.02,
@@ -6214,6 +6213,7 @@
     3.94,
     3.94,
     3.94,
+    3.96,
     3.96,
     3.96,
     3.97,
@@ -43247,14 +43247,14 @@
     },
     {
       "date": "2026-12-24",
-      "peakNavd88Ft": -0.05,
-      "peakMllwFt": 2.08,
-      "classification": "none"
+      "peakNavd88Ft": 3.96,
+      "peakMllwFt": 6.09,
+      "classification": "minor"
     }
   ],
   "sourceFreshness": {
-    "checkedAtUtc": "2026-12-24T08:30:01.269717Z",
-    "latestObservationUtc": "2026-12-24T06:24:00Z",
+    "checkedAtUtc": "2026-12-24T14:26:51.136667Z",
+    "latestObservationUtc": "2026-12-24T13:18:00Z",
     "source": "USGS NWIS instantaneous values",
     "usgsGaugeId": "01407600",
     "parameterCd": "72279",
@@ -43262,11 +43262,11 @@
     "units": "ft",
     "responseDigests": [
       {
-        "url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=01407600&parameterCd=72279&startDT=2026-12-23T05:00:00Z&endDT=2026-12-24T08:30:01.269717Z&siteStatus=all",
-        "sha256": "83dc9993514180a93ac4a021e3d04c7de0de8e764e6f503f1a6393db3d449dd0",
-        "bytes": 22675
+        "url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=01407600&parameterCd=72279&startDT=2026-12-24T05:00:00Z&endDT=2026-12-24T14:26:51.136667Z&siteStatus=all",
+        "sha256": "e6e7ba2a4db2400e07f7813442c781a28cd00bdddf3b664fdd58c5bd7c182e0c",
+        "bytes": 9268
       }
     ],
-    "incrementalFromLocalDate": "2026-12-23"
+    "incrementalFromLocalDate": "2026-12-24"
   }
 }
